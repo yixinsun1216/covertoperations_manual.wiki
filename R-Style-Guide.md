@@ -45,6 +45,7 @@ rather than what we have above.
 ### Style Highlights
 
 * Keep code to 80 characters per line. You can add an 80 character margin in your source pane by going to Tools > Code > Display > Show Margin
+* Use <-, not =, for assignment.
 * add carriage return for code that is longer than one line 
 
 ```
