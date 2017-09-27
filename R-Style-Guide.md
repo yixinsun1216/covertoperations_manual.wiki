@@ -1,14 +1,14 @@
 We follow the general guidelines in Hadley Wickham's [Style Guide](http://adv-r.had.co.nz/Style.html). We also try not to use base R if there is a Wickham alternative. About 99% of what we do can be found in one of these packages:
-* dplyr
-* lubridate
-* readr
-* readxl 
-* sf
-* tibble
-* purrr
-* stringr
-* tidyr
-* ggplot2
+* `dplyr` for data manipulation.
+* `lubridate` for dealing with dates/
+* `readr` and `readxl` for reading in rectangular data. 
+* tibble is a modern re-imagining of data.frames; it provides stricter checking and better formatting than the traditional data frame.
+* stringr for character manipulation and string detection. 
+* `tidyr` makes it easier to tidy up data. The main two functions here are `gather()`, which converts wide data to longer format, and `spread()`, which converts long data to wider format. 
+* `sf` for spatial data manipulation
+* `ggplot2` for plotting and mapping
+* purrr is the functional programming toolkit for R. The main functions here are the `map()` family which replace the `apply` family from base R and `reduce` which replaces the `Reduce` function from base R that iteratively applies a function to a list. 
+
 
 
 ### Piping
@@ -46,6 +46,7 @@ rather than what we have above.
 
 * Keep code to 80 characters per line. You can add an 80 character margin in your source pane by going to Tools > Code > Display > Show Margin
 * Use <-, not =, for assignment.
+* Make sure all datasets are stored as a tibble
 * add carriage return for code that is longer than one line 
 
 ```
