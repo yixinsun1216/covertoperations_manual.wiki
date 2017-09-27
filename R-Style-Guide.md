@@ -7,7 +7,9 @@ We follow the general guidelines in Hadley Wickham's [Style Guide](http://adv-r.
 * `tidyr` makes it easier to tidy up data. The main two functions here are `gather()`, which converts wide data to longer format, and `spread()`, which converts long data to wider format. 
 * `sf` for spatial data manipulation
 * `ggplot2` for plotting and mapping
-* purrr is the functional programming toolkit for R. The main functions here are the `map()` family which replace the `apply` family from base R and `reduce` which replaces the `Reduce` function from base R that iteratively applies a function to a list. 
+* `purrr` is the functional programming toolkit for R. The main functions here are 
+ * `map()` family which replace the `apply` family from base R and 
+ * `reduce` which replaces the `Reduce` function from base R that iteratively applies a function to a list. 
 
 
 
