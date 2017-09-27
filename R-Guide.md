@@ -36,6 +36,7 @@ df %>%
 ``` 
 
 Without piping, the operation would look like 
+
 `arrange(summarise(group_by(df, Animal), MeanWeight = mean(Weight)))`
 
 For further ease of reading, we want to have one function per line when piping. Bad piping style would look like 
