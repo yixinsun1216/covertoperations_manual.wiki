@@ -66,6 +66,7 @@ animals <- (c(1, 1, 2), c(0, 1, 2)) %>%
 ```
 
 ### Learning Materials
+* [RStudio setup and tutorial](https://www.sitepoint.com/introduction-r-rstudio/)
 * [The entire foundations section of Hadley's Advanced R book](http://adv-r.had.co.nz/)
 * [dplyr tutorial](http://seananderson.ca/2014/09/13/dplyr-intro.html)
 * [Programming in R tutorial](http://swcarpentry.github.io/r-novice-inflammation/)
