@@ -15,37 +15,11 @@ No line of code should be more than 100 characters long. All languages we work i
 
 ### Coding Style
 
-Carriage returns should separate blocks of related commands. Major sections of code can be separated with two carriage returns.
-
-Use spaces rather than tab characters to indent. Many editors automatically insert spaces when you press tab. Others allow this as an option.
-
-Commands inside functions or loops should be indented four spaces.
-
-The first row of every function definition should start at zero indent. Do not use indents to indicate levels of the functional hierarchy (functions, sub-functions, sub-sub-functions, etc.)
-
-Logical lines broken across multiple rows (e.g, using `///` in Stata or `...` in Matlab) should be indented two spaces and aligned vertically for clarity. E.g.,
-
-```{.R}
-var inset = {  
-  top:    10,   
-  right:  20,   
-  bottom: 15,   
-  left:   12 
-};
-```
-
-or
-
-```{.R}
-function [data, options] = format_raw_data(
-  str dataset_name,
-  int population,
-  double density,
-  struct options,
-)
-```
-
-Equals signs, arithmetic operators, etc. should be padded with spaces where it improves clarity. Function arguments should be separated with a space after the comma:
+* Carriage returns should separate blocks of related commands. Major sections of code can be separated with two carriage returns.
+* Use spaces rather than tab characters to indent. Many editors automatically insert spaces when you press tab. Others allow this as an option.
+* Commands inside functions or loops should be indented four spaces.
+* The first row of every function definition should start at zero indent. Do not use indents to indicate levels of the functional hierarchy (functions, sub-functions, sub-sub-functions, etc.)
+* Equals signs, arithmetic operators, etc. should be padded with spaces where it improves clarity. Function arguments should be separated with a space after the comma:
 
 ```{.R}
 my_function(x, y, z)
@@ -84,24 +58,3 @@ pigs                  = 8
 dragons               = 25;
 other_animals         = 5;
 ```
-
-### Order functions for linear reading
-
-Remember to order functions for linear reading. E.g.,
-
-```{.R}
-function main
-    [code that calls func_I and func_II]
-function func_I
-    [code that calls func_1]
-function func_1
-    [...]
-function func_II
-    [code that calls func_2]
-function func_2
-    [...]
-```
-
-The alternative ordering would be by function hierarchy: `main`, `func_I`, `func_II`, `func_1`, `func_2`. This arrangement makes that levels at which the different functions live clearer, but is harder to read linearly. It is possible that a script is so long, and has so many levels of functional hierarchy, that nobody would ever read it linearly. In this case, one could argue that arranging by level makes more sense. But the correct response in this case is usually to break the script into multiple files and preserver the property that each individual file can be read beginning-to-end.
-
-
