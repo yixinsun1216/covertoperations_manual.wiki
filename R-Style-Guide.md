@@ -8,8 +8,8 @@ We follow the general guidelines in Hadley Wickham's [Style Guide](http://adv-r.
 * `sf` for spatial data manipulation
 * `ggplot2` for plotting and mapping
 * `purrr` is the functional programming toolkit for R. The main functions here are 
- * `map()` family which replace the `apply` family from base R and 
- * `reduce` which replaces the `Reduce` function from base R that iteratively applies a function to a list. 
+   * `map()` family which replace the `apply` family from base R and 
+   * `reduce` which replaces the `Reduce` function from base R that iteratively applies a function to a list. 
 
 
 
