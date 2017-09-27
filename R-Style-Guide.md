@@ -4,7 +4,9 @@ We follow the general guidelines in Hadley Wickham's [Style Guide](http://adv-r.
 * `readr` and `readxl` for reading in rectangular data. 
 * tibble is a modern re-imagining of data.frames; it provides stricter checking and better formatting than the traditional data frame.
 * stringr for character manipulation and string detection. 
-* `tidyr` makes it easier to tidy up data. The main two functions here are `gather()`, which converts wide data to longer format, and `spread()`, which converts long data to wider format. 
+* `tidyr` makes it easier to tidy up data. The main two functions here are 
+   `gather()`, which converts wide data to longer format, and 
+   `spread()`, which converts long data to wider format. 
 * `sf` for spatial data manipulation
 * `ggplot2` for plotting and mapping
 * `purrr` is the functional programming toolkit for R. The main functions here are 
