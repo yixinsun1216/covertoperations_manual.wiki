@@ -62,7 +62,7 @@ animals <-
 rather than
 
 ```
-animals <- (c(1, 1, 2), c(0, 1, 2)) %>%
+animals <- intersect(c(1, 1, 2), c(0, 1, 2)) %>%
   as_tibble
 ```
 
