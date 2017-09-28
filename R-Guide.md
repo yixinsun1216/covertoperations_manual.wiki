@@ -49,7 +49,7 @@ rather than what we have above.
 
 ### Style Highlights
 
-* In order to make file paths system agnostic, we use the function `file.path()`. 
+* In order to make file paths system agnostic, we use the function `file.path()` to point to directories. 
 * Keep code to 80 characters per line. You can add an 80 character margin in your source pane by going to Tools > Code > Display > Show Margin
 * Use <-, not =, for assignment.
 * Make sure all datasets are stored as a tibble
