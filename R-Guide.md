@@ -19,7 +19,7 @@ We follow the general guidelines in Hadley Wickham's [Style Guide](http://adv-r.
 
 We want to use the piping style as much as can because it organizes code in a very readable fashion. Pipes take the output from one function and feed it to the first argument of the next function. In R, you pipe using the `%>%` symbol. A simple example for finding the maximum of a vector (instead of of `max(c(1, 2, 3))`) is 
 
-`c(1, 2, 3) %>% max`. 
+`c(1, 2, 3) %>% max`
 
 The cool part of piping with `dplyr` is creating piping chains, which basically allows us to order the data manipulation steps in an easily understandable fashion and avoid creating temporary variables in between steps. The example data frame below are weights for different animals, and the piping example will show how we would find the species with the greatest mean weight.
 
