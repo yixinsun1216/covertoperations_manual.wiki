@@ -55,14 +55,14 @@ rather than what we have above.
 * add carriage return for code that is longer than one line 
 
 ```
-animals <-
+check <-
   intersect(c(1, 1, 2), c(0, 1, 2)) %>%
   as_tibble
 ```
 rather than
 
 ```
-animals <- intersect(c(1, 1, 2), c(0, 1, 2)) %>%
+check <- intersect(c(1, 1, 2), c(0, 1, 2)) %>%
   as_tibble
 ```
 
