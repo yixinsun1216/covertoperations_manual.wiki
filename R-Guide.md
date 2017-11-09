@@ -13,7 +13,7 @@ We follow the general guidelines in Hadley Wickham's [Style Guide](http://adv-r.
    * `map()` family which replace the `apply` family from base R and 
    * `reduce` which replaces the `Reduce` function from base R that iteratively applies a function to a list. 
 
-
+Once you have written your code in an .R or .txt file, use source() in R to read the file and execute the commands in the file.
 
 ### Piping
 
