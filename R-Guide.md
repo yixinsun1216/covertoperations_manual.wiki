@@ -75,3 +75,10 @@ check <- intersect(c(1, 1, 2), c(0, 1, 2)) %>%
 * [dplyr tutorial](http://seananderson.ca/2014/09/13/dplyr-intro.html)
 * [Programming in R tutorial](http://swcarpentry.github.io/r-novice-inflammation/)
 * [Spatial data manipulation with `sf`](https://edzer.github.io/UseR2017/)
+
+
+### Random
+
+Running batch job on server
+1. In the first line of R program write #!/usr/bin/Rscript
+2. After finalizing your batch script, type into the command line `chmod +x rprogram.R` followed by `Rscript rprogram.R --verbose`
