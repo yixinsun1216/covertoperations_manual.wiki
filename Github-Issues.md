@@ -40,3 +40,5 @@ When an assignee thinks a task is complete, he/she should:
 We will sometimes acknowledge issues that must be addressed before completion of a project but are not of high enough priority that they will be worked on within a month. To make sure such issues are not forgotten, each project will have a single GitHub issue named "Back-burner issues list" that lists all such issues. This approach avoids clogging up the list of GitHub issues with tasks we will not address for some time.
 
 When the time comes to address a back-burner issue, the assignee will create a new, proper GitHub issue that adheres to the standards above and remove the corresponding entry from the back-burner issues list. All back-burner issues must be addressed before completion of a project.
+
+Extremely helpful [guide](https://help.github.com/categories/managing-your-work-on-github/)
