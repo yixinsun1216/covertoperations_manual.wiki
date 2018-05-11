@@ -13,6 +13,7 @@ Resources for learning git and GitHub workflow:
 - [GitHub learning resources](https://help.github.com/articles/git-and-github-learning-resources/)
 - [Mastering markdown](https://guides.github.com/features/mastering-markdown/)
 - [git-lfs additional info](https://github.com/blog/2079-managing-large-files-with-git-lfs), including GitHub desktop implementation.
+- An actually useful site despite the [name](http://www.ohshitgit.com/)
 
 #### Slack
 We use [Slack](https://slack.com/) for: (1) brief communications and questions that can be easily resolved without creating a formal GitHub issue; and (2) recording meeting notes. [Download](https://get.slack.help/hc/en-us/articles/218080037-Getting-started-for-new-users#3.-download-our-desktop-and-mobile-apps) desktop and mobile apps for Slack.
