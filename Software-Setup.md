@@ -21,6 +21,9 @@ We use [Slack](https://slack.com/) for: (1) brief communications and questions t
 - [Working in Slack](https://get.slack.help/hc/en-us/articles/115004056967)
 - [Slack Posts](https://get.slack.help/hc/en-us/articles/203950418)
 
+#### Server
+We use the RCC server. Steps to getting an account and running jobs can be found [here](https://rcc.uchicago.edu/accounts-allocations/request-account). Their guides are extremely useful for any type of job you want to run. They also offer consulting services, which are quite helpful for most langauges. 
+
 #### R
 [Download R](https://cran.rstudio.com/).  
 You may wish to use [R Studio](https://www.rstudio.com/products/rstudio/download/) to edit R code.
