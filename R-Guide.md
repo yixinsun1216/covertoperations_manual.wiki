@@ -79,6 +79,6 @@ check <- intersect(c(1, 1, 2), c(0, 1, 2)) %>%
 
 ### Random
 
-Running batch job on server
+Running bash job on server
 1. In the first line of R program write #!/usr/bin/Rscript
 2. After finalizing your batch script, type into the command line `chmod +x rprogram.R` followed by `Rscript rprogram.R --verbose`
