@@ -3,7 +3,7 @@ Below are links to installing and setting up the software we will commonly use (
 ### Software installs
 #### GitHub
 We use GitHub for task management and software version control. Send your GitHub username to the group member in charge of setting up the GitHub repository, so that you can be added.
-If you have not used GitHub before, [join GitHub](https://github.com/join) and also either [install GitHub desktop](https://desktop.github.com/) or [install Git](https://git-scm.com/downloads) ([Git for Windows](https://git-for-windows.github.io/) here). You should also install [git-lfs](https://git-lfs.github.com/), which we will use to sync output files (typically pdfs) through GitHub.
+If you have not used GitHub before, [join GitHub](https://github.com/join) and also either [install GitHub desktop](https://desktop.github.com/) or [install Git](https://git-scm.com/downloads) ([Git for Windows](https://git-for-windows.github.io/) here). You should also install [git-lfs](https://git-lfs.github.com/), which we will use to sync output files (typically pdfs) through GitHub. You should upgrade to an [educational account](https://education.github.com/discount_requests/new) so you can use unlimited number of private repositories. 
 
 Resources for learning git and GitHub workflow:
 - [Primer](https://ocw.mit.edu/ans7870/6/6.005/s16/classes/05-version-control/) on version control systems and command line Git
