@@ -1,5 +1,5 @@
 We follow the general guidelines in Hadley Wickham's [Style Guide](http://adv-r.had.co.nz/Style.html). We also try not to use base R if there is a Wickham alternative. About 99% of what we do can be found in one of these packages:
-* `dplyr` for data manipulation.
+* `dplyr` or `data.table` for data manipulation.
 * `lubridate` for dealing with dates/
 * `readr` and `readxl` for reading in rectangular data. 
 * `tibble` is a modern re-imagining of data.frames; it provides stricter checking and better formatting than the traditional data frame.
@@ -27,8 +27,10 @@ The cool part of piping with `dplyr` is creating piping chains, which basically 
 df <-
   tibble(
     ID = c(1, 2, 3, 4, 5), 
-    Animal = c("Dog", "Cat", "Dog", "Bird", "Cat"), 
-    Weight = c(100, 40, 80, 16, 50)
+    Animal = c("Dog", "Cat", "Dog", "Raven", "Cat"), 
+    Weight = c(100, 40, 80, 16, 50),
+    Height = c(23, 18, 40, 3, 16),
+    Family = c("Mammal", "Mammal", "Mammal", "Bird", "Mammal")
   )
 
 df %>%
@@ -46,8 +48,56 @@ For further ease of reading, we want to have one function per line when piping. 
 df %>% group_by(Animal) %>%  summarise(MeanWeight = mean(Weight)) %>%
   arrange(desc(MeanWeight))
 ```
-
 rather than what we have above. 
+
+### Using data.table
+
+Generally, `dplyr` is good for 90% of what we need to do, but it has a tendency to use RAM inefficiently. When this constraint becomes binding, it's time to switch over to `data.table`.
+
+Almost everything you can do in `dplyr` can also be done in `data.table` but it is generally less elegant. Let's keep working with the example animal data-frame we had before. First we will convert it to a `data.table`:
+
+```
+df <-
+  as.data.table(df)
+```
+The general format of a data table command is
+
+```
+table[rows to act on, columns to update/keep, grouping]
+```
+so to summarize the average weight of each animal, we would write
+
+```
+df[,.(MeanWeight = mean(Weight)), by = Animal]
+```
+If we didn't want to lose that height data, we would instead write
+
+```
+df[,`:=`(MeanWeight = mean(Weight)), by = Animal]
+```
+Similar to piping in `dplyr`, there is chaining in `data.table`. Let's say after computing the average weight by animal, we want to compute the average height by family of animals, then we would chain these operations as follows: 
+
+```
+df[,`:=`(MeanWeight = mean(Weight)), by = Animal][
+   ,`:=`(MeanHeight = mean(Height)), by = Family]
+```
+
+One more trick that is very useful is `.SD`. This allows you to manipulate each group of data. Let's say we wanted for each animal the height of the heaviest animal of that type. One approach to doing this is
+
+```
+df[, `:=`(BiggestWeight = max(Weight)), by = Animal][
+   Weight == BiggestWeight, .(GoodHeight = Height, Animal)]
+```
+But what if we wanted this `GoodHeight` column to be added to our original table, this would require us to use a `.SD`:
+
+```
+df[, GoodHeight := .SD[, .(BiggestWeight = max(Weight),
+                           Weight,
+                           Height)][
+                       Weight == BiggestWeight, Height]
+   , by = Animal]
+```
+A comprehensive guide to `data.table` is linked below.
 
 ### Style Highlights
 
@@ -75,7 +125,7 @@ check <- intersect(c(1, 1, 2), c(0, 1, 2)) %>%
 * [dplyr tutorial](http://seananderson.ca/2014/09/13/dplyr-intro.html)
 * [Programming in R tutorial](http://swcarpentry.github.io/r-novice-inflammation/)
 * [Spatial data manipulation with `sf`](https://edzer.github.io/UseR2017/)
-
+* [Extensive data.table guide](https://cran.r-project.org/web/packages/data.table/vignettes/datatable-intro.html)
 
 ### Random
 
