@@ -31,6 +31,7 @@ You may wish to use [R Studio](https://www.rstudio.com/products/rstudio/download
 - [Software Carpentry: Programming](http://swcarpentry.github.io/r-novice-inflammation/)
 - [R for Stata Users](https://edisciplinas.usp.br/pluginfile.php/176854/mod_resource/content/3/R%20for%20Stata%20users.pdf)
 - [Swirl](http://swirlstats.com/)
+- Setting up R with [Sublime](http://unca-pols.org/2018/01/24/Day_02/)
 
 #### Latex
 We write papers in latex. You will need a latex compiler from [MikTex](https://miktex.org/) as well as a text editor that integrates with MikTex. [TeXstudio](http://www.texstudio.org/) and [WinEdt](http://www.winedt.com/) are two options, among others, you might consider.
