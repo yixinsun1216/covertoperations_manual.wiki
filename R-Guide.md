@@ -126,6 +126,7 @@ check <- intersect(c(1, 1, 2), c(0, 1, 2)) %>%
 * [Programming in R tutorial](http://swcarpentry.github.io/r-novice-inflammation/)
 * [Spatial data manipulation with `sf`](https://edzer.github.io/UseR2017/)
 * [Extensive data.table guide](https://cran.r-project.org/web/packages/data.table/vignettes/datatable-intro.html)
+* Regular expression in R [tutorial](https://stringr.tidyverse.org/articles/regular-expressions.html)
 
 ### Random
 
