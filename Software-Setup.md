@@ -43,4 +43,8 @@ A university license may be available, or you can [order Stata directly](http://
 - An Introduction to Modern Econometrics Using Stata, hard copy
 
 
+#### Getting Linux on Windows PC
+Follow the instructions [here](Follow installation description [here](https://drupal.psu.edu/blog/post/enable-linux-bash-shell-windows-10) 
+
+
 
