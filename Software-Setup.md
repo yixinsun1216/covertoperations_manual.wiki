@@ -25,7 +25,7 @@ We use [Slack](https://slack.com/) for: (1) brief communications and questions t
 We use the RCC server. Steps to getting an account and running jobs can be found [here](https://rcc.uchicago.edu/accounts-allocations/request-account). Their guides are extremely useful for any type of job you want to run. They also offer consulting services, which are quite helpful for most langauges. 
 
 Some useful commands:
-`squeue --user=CNETID` to check how much time has elapsed
+`squeue --user=CNETID` to check how much time has elapsed \linebreak
 `cat output_file.out` to check what is in the output file
 `squeue --partition=covert-dingel` to check what is being run on Thom's partition
 
