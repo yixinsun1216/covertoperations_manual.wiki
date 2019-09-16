@@ -78,3 +78,8 @@ After submitting, use the following commands to manage your job:
 
 `scancel 8885128` to cancel a job. 8885128 is a sample job ID, but to check the ID of the job you wish to cancel, see the JOBID column from `squeue --user=CNETID`
 
+
+
+Other useful pages:
+* Glossary of [terms](https://rcc.uchicago.edu/docs/glossary/index.html)
+* University of Utah's [help pages](https://curc.readthedocs.io/en/latest/running-jobs/batch-jobs.html) which go into even more depth than the Midway help pages
