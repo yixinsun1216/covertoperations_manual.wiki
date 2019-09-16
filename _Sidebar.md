@@ -6,4 +6,5 @@
    - [Github Commits](https://github.com/yixinsun1216/covertoperations_manual/wiki/Github-Commits)
 * [Coding Principles](https://github.com/yixinsun1216/covertoperations_manual/wiki/Coding-Principles)
 * [R Guide](https://github.com/yixinsun1216/covertoperations_manual/wiki/R-Guide)
+* [Midway Guide](https://github.com/yixinsun1216/covertoperations_manual/wiki/Midway-Guide)
 * [Data Resources](https://github.com/yixinsun1216/covertoperations_manual/wiki/Great-Resources)
