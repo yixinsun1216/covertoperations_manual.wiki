@@ -7,7 +7,7 @@ There are a 2 ways to "do stuff" on Midway: login node vs compute node
 
 To help you get started:
 * Steps to getting an account and running jobs can be found [here](https://rcc.uchicago.edu/accounts-allocations/request-account). 
-* Their guides are extremely useful for any type of job you want to run. 
+* Their [guides](https://rcc.uchicago.edu/docs/using-midway/index.html) are extremely useful for any type of job you want to run. 
 * They also offer computing consulting services, which are quite helpful for most languages in addition to question about running jobs on the server. The email for their consulting service is 'rt@rcc.uchicago.edu', and they also have in person consultation services in the Regenstein library. 
 
 
