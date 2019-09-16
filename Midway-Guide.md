@@ -55,6 +55,8 @@ module load proj/4.9
 
 Rscript ~/texas/code/server/lease_mapping.R
 ```
+
+Deciphering the directives jibberish:
 * job-name: Name of your job so you can identify it in a queue
 * output: name of the file that will store the batch script's output. For example, if you are running an R script, this will hold all warnings, messages, and print statements. 
 * error: name of the file that will store the batch script's error messages. 
