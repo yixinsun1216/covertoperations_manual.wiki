@@ -1,4 +1,4 @@
-### Overview
+## Overview
 We use the RCC Midway2 server. RRC manages usage of the system through jobs. Jobs are simply an allotment of resources that can be used to execute processes. RRC uses a program named the Simple Linux Utility for Resource Management, or [Slurm](https://slurm.schedmd.com), to schedule jobs as well as interactive access to compute nodes.
 
 There are a 2 ways to "do stuff" on Midway: login node vs compute node
@@ -11,16 +11,16 @@ To help you get started:
 * They also offer computing consulting services, which are quite helpful for most languages in addition to question about running jobs on the server. The email for their consulting service is 'rt@rcc.uchicago.edu', and they also have in person consultation services in the Regenstein library. 
 
 
-### login node
+## login node
 Midway2 uses a unix shell, so navigating the command line requires unix commands. [Here](https://swcarpentry.github.io/shell-novice/reference/) is a tutorial on basic Unix commands. 
 
 I usually use the login node for installing software and R packages, debugging code, interacting with git, editing and managing nano files, submitting jobs. Basically any work that is not long-running or computationally intensive.
 
 
-### sinteractive
+## sinteractive
 Interactive jobs allow a user to interact with jobs in real time. With interactive jobs, users request time and resources to work on a compute node directly. Users can then run graphical user interface (GUI) applications, execute scripts, or run other commands directly on a compute node. I do not really use this, but this can give you more flexibility in debugging your batch jobs. More information on how to request sinteractive sessions can be found [here](https://rcc.uchicago.edu/docs/using-midway/index.html)
 
-### batch jobs
+## batch jobs
 The primary method of running applications on Midway2 is through a batch job. A batch job is a job that runs on a compute node with little or no interaction with the users. You should use batch jobs for:
 * Any computationally expensive application that could take hours or days to run
 * Any application that requires little or no user input
