@@ -29,17 +29,20 @@ The primary method of running applications on Midway2 is through a batch job. A 
 Unlike running an application on your personal machine, you do not call the application you wish to run directly. Instead you create a job script that includes a call to your application. Job scripts are a text file with a set of resource requests and commands. When a job script is submitted all the commands in the job script are executed on a compute node.
 
 #### Making a job script
-Job scripts have 3 primary parts: directives, loading software, and user scripting. 
+I typically create a job through the login node using the `nano` command. This creates a text file where I write my batch script, then save it with the name job-name.sbatch. Job scripts have 3 primary parts: directives, loading software, and user scripting. 
 1. Directives: gives all Slurm parameters for setting up your job
-2. Loading software: loading specific pieces of software you need for your job into your environment. 
+2. Loading software: loading specific pieces of software you need for your job into your environment. To check what software is available on Midway2, refer to this [list](https://rcc.uchicago.edu/docs/software/modules/index.html#modules)
 3. User scripting: commands you wish to be executed in your job.
+
+Below is a sample script where the #SBATCH section is the **directives**, the module load section is the **loading software**, and the Rscript is the **user scripting**. This is the set of default directives I usually use, but the [slurm website](https://slurm.schedmd.com/sbatch.html) has an exhaustive list of the possible commands. 
+
 ```
 #!/bin/bash
 #SBATCH --job-name=lease_mapping
 #SBATCH --output=lease_mapping.out
 #SBATCH --error=lease_mapping.err
 #SBATCH --time=24:00:00
-#SBATCH --partition=bigmem2
+#SBATCH --partition=covert-dingel
 #SBATCH --exclusive
 #SBATCH --mail-type=END,FAIL
 
@@ -51,15 +54,24 @@ module load proj/4.9
 
 
 Rscript ~/texas/code/server/lease_mapping.R
-
 ```
-Once you’ve created your job script it can be submitted to the Slurm queue with the sbatch command followed by your job script name:
+* job-name: Name of your job so you can identify it in a queue
+* output: name of the file that will store the batch script's output. For example, if you are running an R script, this will hold all warnings, messages, and print statements. 
+* error: name of the file that will store the batch script's error messages. 
+* time: limit on the total run time of the job allocation
+* partition: name of the partition for the resources allocation, which specifies which nodes your job is running on. Thom's partition is named covert-dingel, but you may also use `broadwl`(if covert-dingel has no resources at the moment) and `bigmem2` (if your job requires more than 60 GB of memory). 
+* exclusive: requires that the job allocation can not share nodes with other running jobs
+* mail-type: notifies you by email when certain event types occur. In this case, it notifies you when your batch script stops running. 
 
-sbatch <your-jobscript-name>
+Once you’ve created your job script it can be submitted to the Slurm queue with the sbatch command followed by your job script name:
+`sbatch <your-jobscript-name>`
+
+After submitting, use the following commands to manage your job:
 `squeue --user=CNETID` to check how much time has elapsed 
 
-`cat output_file.out` to check what is in the output file
+`nano output_file.out` to check what is in the output file
 
-`squeue --partition=covert-dingel` to check what is being run on Thom's partition
+`squeue --partition=covert-dingel` to check what is being run on Thom's partition (or broadwl/bigmem2 depending on which partition you chose)
 
-Writing batch scripts: [Midway resources](https://rcc.uchicago.edu/docs/using-midway/index.html#batch-jobs) gives an example of how to write batch scripts. [This](https://slurm.schedmd.com/sbatch.html) is also a dictionary of what the argument options mean.
+`scancel 8885128` to cancel a job. 8885128 is a sample job ID, but to check the ID of the job you wish to cancel, see the JOBID column from `squeue --user=CNETID`
+
