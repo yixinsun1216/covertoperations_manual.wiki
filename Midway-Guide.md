@@ -65,6 +65,8 @@ Deciphering the directives jibberish:
 * exclusive: requires that the job allocation can not share nodes with other running jobs
 * mail-type: notifies you by email when certain event types occur. In this case, it notifies you when your batch script stops running. 
 
+NOTE: if you are running things on `broadwl` or `bigmem2` you should not use the --exclusive flag, as you are sharing these partitions with the rest of the university and thus often have to queue for resources. To make sure you are allocated space ASAP, you should estimate the memory and cores you need for your job using flags like `--nodes`, `--ntasks-per-node`, and `--mem-per-cpu`. 
+
 #### Running jobs on Midway2
 Once you’ve created your job script it can be submitted to the Slurm queue with the sbatch command followed by your job script name:
 `sbatch <your-jobscript-name>`
