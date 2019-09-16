@@ -69,7 +69,7 @@ Once you’ve created your job script it can be submitted to the Slurm queue wit
 After submitting, use the following commands to manage your job:
 `squeue --user=CNETID` to check how much time has elapsed 
 
-`nano output_file.out` to check what is in the output file
+`nano output_file.out` to check what is in the output file. Alternatively, `nano output_file.err` to check what is in the error file. 
 
 `squeue --partition=covert-dingel` to check what is being run on Thom's partition (or broadwl/bigmem2 depending on which partition you chose)
 
