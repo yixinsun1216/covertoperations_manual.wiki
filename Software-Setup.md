@@ -31,6 +31,8 @@ Some useful commands:
 
 `squeue --partition=covert-dingel` to check what is being run on Thom's partition
 
+Writing batch scripts: [Midway resources](https://rcc.uchicago.edu/docs/using-midway/index.html#batch-jobs) gives an example of how to write batch scripts. [This](https://slurm.schedmd.com/sbatch.html) is also a dictionary of what the argument options mean.
+
 #### R
 [Download R](https://cran.rstudio.com/).  
 You may wish to use [R Studio](https://www.rstudio.com/products/rstudio/download/) to edit R code.
