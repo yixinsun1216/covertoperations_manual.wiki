@@ -28,7 +28,7 @@ The primary method of running applications on Midway2 is through a batch job. A 
 
 Unlike running an application on your personal machine, you do not call the application you wish to run directly. Instead you create a job script that includes a call to your application. Job scripts are a text file with a set of resource requests and commands. When a job script is submitted all the commands in the job script are executed on a compute node.
 
-#### Making a job script
+#### Writing a job script
 I typically create a job through the login node using the `nano` command. This creates a text file where I write my batch script, then save it with the name job-name.sbatch. Job scripts have 3 primary parts: directives, loading software, and user scripting. 
 1. Directives: gives all Slurm parameters for setting up your job
 2. Loading software: loading specific pieces of software you need for your job into your environment. To check what software is available on Midway2, refer to this [list](https://rcc.uchicago.edu/docs/software/modules/index.html#modules)
@@ -63,6 +63,7 @@ Rscript ~/texas/code/server/lease_mapping.R
 * exclusive: requires that the job allocation can not share nodes with other running jobs
 * mail-type: notifies you by email when certain event types occur. In this case, it notifies you when your batch script stops running. 
 
+#### Running jobs on Midway2
 Once you’ve created your job script it can be submitted to the Slurm queue with the sbatch command followed by your job script name:
 `sbatch <your-jobscript-name>`
 
