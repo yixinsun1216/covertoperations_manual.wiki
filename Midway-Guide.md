@@ -85,3 +85,4 @@ After submitting, use the following commands to manage your job:
 Other useful pages:
 * Glossary of [terms](https://rcc.uchicago.edu/docs/glossary/index.html)
 * University of Utah's [help pages](https://curc.readthedocs.io/en/latest/running-jobs/batch-jobs.html) which go into even more depth than the Midway help pages
+* [Explanation](http://hpc-support.lboro.ac.uk/slurm-nodes-cpus-tasks.html) of nodes vs tasks vs cpus 
